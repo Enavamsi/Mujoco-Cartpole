@@ -120,7 +120,7 @@ The built-in push or a key press applies an external force to the cart. The bala
 
 ## Simulation results
 
-![Measured angle, cart position, commanded voltage, and post-push recovery from the default simulation](assets/cartpole-response.png)
+![Measured angle, cart position, commanded voltage, and post-push recovery from the default simulation](cartpole/assets/cartpole-response.png)
 
 The default headless run starts centered with the pole hanging. The results below refer to this single 12-second run.
 
