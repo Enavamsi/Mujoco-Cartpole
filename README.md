@@ -2,7 +2,7 @@
 
 A motorized cart swings a freely hinged pole from hanging to upright, keeps it balanced, and recovers after a sideways push. The control loop runs at **100 Hz** and uses simulated encoder and current readings. The plant includes a **12 V DC motor**, electrical lag, joint friction, and a finite rail.
 
-![Four MuJoCo frames showing the pole hanging, swinging upward, balancing upright, and tilting after a push](assets/cartpole-sequence.png)
+![Four MuJoCo frames showing the pole hanging, swinging upward, balancing upright, and tilting after a push](Mujoco-Cartpole/assets/cartpole-sequence.png)
 
 ## Run the project
 
